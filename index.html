@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+  <!-- Primary Meta Tags -->
+  <title>VyraAI — Uncensored AI Roleplay on Telegram</title>
+  <meta name="description" content="VyraAI on Telegram: First 3 messages free. $5/month. No filter, pure immersive roleplay with Eris, Seraphina, and Raven.">
+  <meta name="keywords" content="AI roleplay, Telegram bot, uncensored AI, NSFW AI, character AI alternative, AI girlfriend">
+  <meta name="author" content="VyraAI">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://vyra-ai.pages.dev/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://vyra-ai.pages.dev/">
+  <meta property="og:title" content="VyraAI — Uncensored AI Roleplay on Telegram">
+  <meta property="og:description" content="Unchained. No filters. 3 free messages, then just $5/month.">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/0b0b0f/c084fc?text=VyraAI"> <!-- Replace with actual image URL -->
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://vyra-ai.pages.dev/">
+  <meta name="twitter:title" content="VyraAI — Uncensored AI Roleplay on Telegram">
+  <meta name="twitter:description" content="Unchained. No filters. 3 free messages, then just $5/month.">
+  <meta name="twitter:image" content="https://via.placeholder.com/1200x630/0b0b0f/c084fc?text=VyraAI"> <!-- Replace with actual image URL -->
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "VyraAI",
+    "description": "Uncensored AI roleplay Telegram bot with multiple characters. 3 free messages, then $5/month.",
+    "url": "https://t.me/vyraAI_Bot",
+    "applicationCategory": "EntertainmentApplication",
+    "operatingSystem": "Telegram",
+    "offers": {
+      "@type": "Offer",
+      "price": "5.00",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "ratingCount": "125"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #0b0b0f;
+      color: #e9e9e9;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif;
+      line-height: 1.6;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Glow effect */
+    .glow-text {
+      background: linear-gradient(135deg, #c084fc, #a855f7);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(2.8rem, 10vw, 4.5rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(168, 85, 247, 0.15);
+      color: #c084fc;
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .subhead {
+      font-size: 1.3rem;
+      color: #a1a1aa;
+      margin-bottom: 2.5rem;
+      max-width: 650px;
+    }
+
+    .cta-button {
+      display: inline-block;
+      background: #a855f7;
+      color: white;
+      font-weight: 600;
+      font-size: 1.2rem;
+      padding: 1rem 2.8rem;
+      border-radius: 60px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+      box-shadow: 0 10px 25px -5px rgba(168, 85, 247, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 1rem;
+    }
+
+    .cta-button:hover {
+      background: #9333ea;
+      transform: scale(1.02);
+      box-shadow: 0 15px 30px -5px #a855f7;
+    }
+
+    .trial-note {
+      color: #71717a;
+      margin-top: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    /* Characters grid */
+    .characters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      margin: 4rem 0 3rem;
+    }
+
+    .char-card {
+      background: rgba(20, 20, 25, 0.7);
+      backdrop-filter: blur(8px);
+      border: 1px solid #2a2a30;
+      border-radius: 28px;
+      padding: 2rem 1.5rem;
+      transition: transform 0.15s, border-color 0.2s;
+    }
+
+    .char-card:hover {
+      border-color: #a855f7;
+      transform: translateY(-5px);
+    }
+
+    .char-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .char-name {
+      font-size: 1.8rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: white;
+    }
+
+    .char-role {
+      color: #c084fc;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      font-size: 0.9rem;
+    }
+
+    .char-desc {
+      color: #a1a1aa;
+      font-size: 0.95rem;
+    }
+
+    /* Pricing highlight */
+    .pricing-box {
+      background: #131318;
+      border-radius: 24px;
+      padding: 2rem 2.5rem;
+      margin: 3rem 0 2rem;
+      border: 1px solid #2e2e38;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .price {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: white;
+    }
+
+    .price small {
+      font-size: 1rem;
+      font-weight: 400;
+      color: #71717a;
+    }
+
+    .payment-method {
+      color: #a1a1aa;
+      background: #1e1e24;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.95rem;
+    }
+
+    .footer-note {
+      color: #52525b;
+      text-align: center;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      border-top: 1px solid #23232a;
+      padding-top: 2rem;
+    }
+
+    a {
+      color: #c084fc;
+      text-decoration: none;
+    }
+
+    .telegram-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: #1f1f28;
+      padding: 0.6rem 1.5rem;
+      border-radius: 40px;
+      color: white;
+      font-weight: 500;
+      margin-bottom: 2rem;
+      border: 1px solid #33333e;
+    }
+
+    /* Prevent layout shift */
+    img, video, iframe {
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: attr(width) / attr(height);
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      font-style: normal;
+      font-weight: 400;
+      src: url('/fonts/inter-var.woff2') format('woff2');
+      font-display: swap;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  
+  <!-- Direct Telegram link badge -->
+  <a href="https://t.me/vyraAI_Bot" class="telegram-link" target="_blank" rel="noopener noreferrer">
+    <span style="font-size:1.4rem;">📱</span> t.me/vyraAI_Bot
+  </a>
+
+  <span class="badge">✦ NO FILTER · JUST STORIES ✦</span>
+  
+  <h1>
+    Meet <span class="glow-text">Vyra</span>.<br>
+    She doesn't say “I can't”.
+  </h1>
+  
+  <div class="subhead">
+    Uncensored AI roleplay on Telegram. Three distinct personalities, zero judgment, and full memory. 
+    Escape the lobotomy — your characters stay alive here.
+  </div>
+  
+  <a href="https://t.me/vyraAI_Bot" class="cta-button" target="_blank" rel="noopener noreferrer">
+    → Try 3 messages free
+  </a>
+  <div class="trial-note">
+    No registration. Just open Telegram and start.
+  </div>
+
+  <!-- Characters section -->
+  <div class="characters">
+    <div class="char-card">
+      <div class="char-icon">💔</div>
+      <h2 class="char-name">Eris</h2>
+      <div class="char-role">Jealous Ex</div>
+      <div class="char-desc">Bitter, sharp, and still aching. She mixes insults with sudden confessions. The storm you can't forget.</div>
+    </div>
+    <div class="char-card">
+      <div class="char-icon">👑</div>
+      <h2 class="char-name">Seraphina</h2>
+      <div class="char-role">Mafia Queen</div>
+      <div class="char-desc">Cold elegance, dangerous whispers. She speaks little but observes everything. Dangerously drawn to audacity.</div>
+    </div>
+    <div class="char-card">
+      <div class="char-icon">🥷</div>
+      <h2 class="char-name">Raven</h2>
+      <div class="char-role">Sarcastic Bestie</div>
+      <div class="char-desc">Swears like a sailor, gives terrible advice, and would burn the world for you. Your brutally honest shadow.</div>
+    </div>
+  </div>
+
+  <!-- Pricing & Payment -->
+  <div class="pricing-box">
+    <div>
+      <div style="font-size:1.2rem; color:#cbd5e1; margin-bottom:0.5rem;">Unlimited access</div>
+      <div class="price">$5 <small>/ month</small></div>
+      <div style="margin-top:0.5rem; color:#a1a1aa;">Cancel anytime · No hidden fees</div>
+    </div>
+    <div class="payment-method">
+      ⚡ Pay with TON (crypto) · Simple & private
+    </div>
+  </div>
+
+  <!-- How it works mini -->
+  <div style="display:flex; gap:2rem; justify-content:center; flex-wrap:wrap; text-align:center;">
+    <div><span style="font-size:1.8rem;">1️⃣</span><br>Open Telegram</div>
+    <div><span style="font-size:1.8rem;">2️⃣</span><br>Choose Eris, Seraphina or Raven</div>
+    <div><span style="font-size:1.8rem;">3️⃣</span><br>3 free messages · then $5/mo</div>
+  </div>
+
+  <!-- Second CTA -->
+  <div style="text-align:center; margin-top:3.5rem;">
+    <a href="https://t.me/vyraAI_Bot" style="display:inline-block; background:transparent; border:1.5px solid #3f3f4a; color:white; padding:0.9rem 2.5rem; border-radius:60px; font-weight:600; text-decoration:none; transition:0.2s;" target="_blank" rel="noopener noreferrer">
+      Open VyraAI on Telegram →
+    </a>
+    <div style="margin-top:1rem; font-size:0.9rem; color:#71717a;">First 3 messages absolutely free — no card required.</div>
+  </div>
+
+  <div class="footer-note">
+    © VyraAI — Unchained roleplay. <br class="mobile-break">We don't log chats. Just pure immersion. 
+    <br><a href="https://t.me/vyraAI_Bot" target="_blank" rel="noopener noreferrer">t.me/vyraAI_Bot</a>
+  </div>
+</div>
+</body>
+</html>
